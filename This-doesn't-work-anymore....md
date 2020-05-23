@@ -1,0 +1,1 @@
+But I've adapted some aspects of it for another project [here](https://github.com/rkurchin/dennis_beer), check it out if you're looking for this functionality!
